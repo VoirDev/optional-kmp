@@ -43,7 +43,7 @@ mavenPublishing {
     pom {
         name.set("Optional - Kotlin Multiplatform tri-state optional type")
         description.set("A Kotlin Multiplatform tri-state optional type for partial updates and patch DTOs, distinguishing absent, explicit null, and non-null values.")
-        url.set("https://github.com/VoirDev/optional/")
+        url.set("https://github.com/VoirDev/optional-kmp/")
 
         licenses {
             license {
@@ -63,9 +63,9 @@ mavenPublishing {
         }
 
         scm {
-            url.set("https://github.com/VoirDev/optional/")
-            connection.set("scm:git:git://github.com/VoirDev/optional.git")
-            developerConnection.set("scm:git:ssh://git@github.com/VoirDev/optional.git")
+            url.set("https://github.com/VoirDev/optional-kmp/")
+            connection.set("scm:git:git://github.com/VoirDev/optional-kmp.git")
+            developerConnection.set("scm:git:ssh://git@github.com/VoirDev/optional-kmp.git")
         }
     }
 }
