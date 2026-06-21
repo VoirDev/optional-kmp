@@ -5,7 +5,7 @@ plugins {
     alias(libs.plugins.serialization) apply false
 }
 
-val projectVersion = providers.gradleProperty("releaseVersion").orElse("1.0.0").get()
+val projectVersion = providers.gradleProperty("releaseVersion").orElse("1.0.1").get()
 
 allprojects {
     group = "dev.voir"
